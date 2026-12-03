@@ -4,7 +4,7 @@
 
 Sou estudante de Ciência da Computação e de Sistemas de Informação, com grande interesse na área de design gráfico.
 
-- Atualmente trabalhando em: **VERDIGIS - Soluções inteligentes em ESG**
+- Atualmente trabalhando em: **VERDIGIS - Soluções inteligentes em ESG** & **artlog - um museu no seu bolso**
 
 ---
 
